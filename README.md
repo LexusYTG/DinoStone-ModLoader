@@ -55,30 +55,30 @@ Al aportar: ૮₍ ˃ ⤙ ˂ ₎ა
 ## requisitos de build ∘ ∘ ∘ ( °ヮ° ) ?
 
 
--- apk original de la version 2.x.x.29 en /apk/original (debe crear la ruta a mano)
+-- apk original de la versión 2.x.x.29 en /apk/original (debe crear la ruta a mano)
 
 ## gradle y agp
 
 -- gradle 9.9.4 agp 8.5.2 probados ,si usas otro y falla ,no me hago responsable
 
-## graddlew y warpers
+## gradlew y wrappers
 
 -- no hay ,ni va a haber
--- el programa usa gradle assembledebug puesto que fue pensando para termux donde gradle se instala directamente en la terminal y gradlew baja aapt2 de x86
+-- el programa usa gradle assembledebug puesto que fue pensado para termux donde gradle se instala directamente en la terminal y gradlew baja aapt2 de x86
 
 ## java ,make ,cmake ,clang ,ninja
  
--- se usa java 21 y es compatibe hasta con java 8 ,make ,cmake ,clang ,ninja ,se usan los del ndk de android ndk 30
+-- se usa java 21 y es compatible hasta con java 8 ,make ,cmake ,clang ,ninja ,se usan los del ndk de android ndk 30
 
 ## android sdk ,android ndk
 
--- se usa android sdk 37 con android ndk r30 ,si tienes sdk37.0 ,renombralo o cambalo en el build.gradle
+-- se usa android sdk 37 con android ndk r30 ,si tienes sdk37.0 ,renombralo o cambialo en el build.gradle
 
 
 ## E FIN
 hasta aquí llega este documento 
-este documento y el codigo que aquí se sirve fue escrito con cariño por manos humanas ,no se niega ayuda de la ia ,es una herramienta que debe ser aprovechada
-si ves errores de redacción y o gramaticales ,se agradeceria que lo comentes ,lo corregire cuando lo vea (ó﹏ò｡)
+este documento y el código que aquí se sirve fue escrito con cariño por manos humanas ,no se niega ayuda de la ia ,es una herramienta que debe ser aprovechada
+si ves errores de redacción y o gramaticales ,se agradecería que lo comentes ,lo corregire cuando lo vea (ó﹏ò｡)
 
 adios y gracias por leer
 (づ ᴗ _ᴗ)づ♡
@@ -91,10 +91,10 @@ JAMÁS USES LA IA DE GOOGLE PARA ESTO ,TE VA A INCENTIVAR A COMETER ERRORES ,VA 
 
 paso a paso real para termux
 
-abres claude ,es el único que vale la pena actualmente sin matarte con limites de uso (también sirve leo ,la ia de brave ,sorprendentemente funciona bien XD)
+abres claude ,es el único que vale la pena actualmente sin matarte con límites de uso (también sirve leo ,la ia de brave ,sorprendentemente funciona bien XD)
 
-le pides que te guie para instalar el android sdk y ndk ,estos existen compilados para termux
-yo uso los del repo termuxvoid ,tiene un script automatico para todo que te lo deja tan facil como
+le pides que te guíe para instalar el android sdk y ndk ,estos existen compilados para termux
+yo uso los del repo termuxvoid ,tiene un script automatico para todo que te lo deja tan fácil como
 
 pkg install android-sdk android-ndk android-cmake
 
@@ -107,4 +107,4 @@ si no encuentra alguno ,actualiza con pkg update
 
 agp se autoinstala en el build
 
-si alguna herramienta falta ,instalala con pkg install nombre de la herramienta ,si no sabes cual es ,pkg search *nombre*
+si alguna herramienta falta ,instalala con pkg install nombre de la herramienta ,si no sabes cuál es ,pkg search *nombre*
