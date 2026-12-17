@@ -1,0 +1,31 @@
+B_GetObjectsOfClass|GetObjectsOfClass(UClass*, TArray<UObject*, FDefaultAllocator>&, bool, EObjectFlags, EInternalObjectFlags)
+B_AShooterHUD__DrawHUD|AShooterHUD::DrawHUD()
+B_APrimalCharacter__GetCharacterStatusComponent|APrimalCharacter::GetCharacterStatusComponent()
+B_APrimalCharacter__SetHealth|APrimalCharacter::SetHealth(int, float)
+B_UGameplayStatics__GetPlayerController|UGameplayStatics::GetPlayerController(UObject const*, int)
+B_APlayerController__AddCheats|APlayerController::AddCheats(bool)
+B_AShooterPlayerController__ConsoleCommand|AShooterPlayerController::ConsoleCommand(FString const&, bool)
+B_UPrimalCharacterStatusComponent__SetMaxStatusValue|UPrimalCharacterStatusComponent::SetMaxStatusValue(EPrimalCharacterStatusValue::Type, float)
+B_AHUD__DrawRect|AHUD::DrawRect(FLinearColor, float, float, float, float)
+B_AHUD__DrawText|AHUD::DrawText(FString const&, FLinearColor, float, float, UFont*, float, bool)
+B_APrimalCharacter__IsDead|APrimalCharacter::IsDead() const
+B_APrimalCharacter__GetHealth|APrimalCharacter::GetHealth(int) const
+B_APlayerController__GetInputTouchState|APlayerController::GetInputTouchState(ETouchIndex::Type, float&, float&, bool&) const
+B_UObjectBaseUtility__GetPathName|UObjectBaseUtility::GetPathName(UObject const*, FString&) const
+B_AActor__SetActorLocation|AActor::SetActorLocation(FVector const&, bool, FHitResult*, ETeleportType)
+B_AActor__SetRootComponent|AActor::SetRootComponent(USceneComponent*)
+B_StaticConstructObject|StaticConstructObject(UClass*, UObject*, FName, EObjectFlags, UObject*, bool, FObjectInstancingGraph*)
+B_StaticFindObject|StaticFindObject(UClass*, UObject*, wchar_t const*, bool)
+B_StaticLoadClass|StaticLoadClass(UClass*, UObject*, wchar_t const*, wchar_t const*, unsigned int, UPackageMap*)
+B_UActorComponent__RegisterComponent|UActorComponent::RegisterComponent()
+B_UGameplayStatics__BeginDeferredActorSpawnFromClass|UGameplayStatics::BeginDeferredActorSpawnFromClass(UObject const*, TSubclassOf<AActor>, FTransform const&, ESpawnActorCollisionHandlingMethod, AActor*)
+B_UGameplayStatics__FinishSpawningActor|UGameplayStatics::FinishSpawningActor(AActor*, FTransform const&)
+B_UGameplayStatics__GetPlayerPawn|UGameplayStatics::GetPlayerPawn(UObject const*, int)
+B_UObject__ProcessEvent|UObject::ProcessEvent(UFunction*, void*)
+B_UProceduralMeshComponent__CreateMeshSection|UProceduralMeshComponent::CreateMeshSection(int, TArray<FVector, FDefaultAllocator> const&, TArray<int, FDefaultAllocator> const&, TArray<FVector, FDefaultAllocator> const&, TArray<FVector2D, FDefaultAllocator> const&, TArray<FColor, FDefaultAllocator> const&, TArray<FProcMeshTangent, FDefaultAllocator> const&, bool)
+B_UProceduralMeshComponent__StaticClass|UProceduralMeshComponent::StaticClass()
+B_FName__ToString|FName::ToString(FString&) const
+B_UProceduralMeshComponent__AddCollisionConvexMesh|UProceduralMeshComponent::AddCollisionConvexMesh(TArray<FVector, FDefaultAllocator>)
+B_UProceduralMeshComponent__UpdateCollision|UProceduralMeshComponent::UpdateCollision()
+B_UPrimitiveComponent__SetCollisionEnabled|UPrimitiveComponent::SetCollisionEnabled(ECollisionEnabled::Type)
+B_UPrimitiveComponent__SetCollisionResponseToAllChannels|UPrimitiveComponent::SetCollisionResponseToAllChannels(ECollisionResponse)

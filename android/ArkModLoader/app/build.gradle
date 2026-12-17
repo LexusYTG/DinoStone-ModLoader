@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ark.modloader'
+    compileSdk 37
+    defaultConfig {
+        applicationId 'com.studiowildcard.wardrumstudios.ark'
+        minSdk 24
+        targetSdk 28
+        versionCode 1
+        versionName '0.1'
+    }
+}
