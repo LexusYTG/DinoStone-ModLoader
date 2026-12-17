@@ -68,7 +68,7 @@ Al aportar: ૮₍ ˃ ⤙ ˂ ₎ა
 
 ## java ,make ,cmake ,clang ,ninja
  
--- se usa java 21 y es compatibe asta con java 8 ,make ,cmake ,clang ,ninja ,se usan los del ndk de android ndk 30
+-- se usa java 21 y es compatibe hasta con java 8 ,make ,cmake ,clang ,ninja ,se usan los del ndk de android ndk 30
 
 ## android sdk ,android ndk
 
@@ -76,9 +76,9 @@ Al aportar: ૮₍ ˃ ⤙ ˂ ₎ა
 
 
 ## E FIN
-asta aqui llega este documento 
-este documento y el codigo que aqui se sirve fue escrito con cariño por manos humanas ,no se niega ayuda de la ia ,es una herramienta que debe ser aprovechada
-si ves herrores de redacsion y o gramaticales ,se agradeceria que lo comentes ,lo corregire cuando lo vea (ó﹏ò｡)
+hasta aquí llega este documento 
+este documento y el codigo que aquí se sirve fue escrito con cariño por manos humanas ,no se niega ayuda de la ia ,es una herramienta que debe ser aprovechada
+si ves errores de redacción y o gramaticales ,se agradeceria que lo comentes ,lo corregire cuando lo vea (ó﹏ò｡)
 
 adios y gracias por leer
 (づ ᴗ _ᴗ)づ♡
@@ -87,24 +87,24 @@ adios y gracias por leer
 
 ## ADVERTENCIA A LOS QUE USEN IA PARA O COMO AYUDA
 
-JAMAS USES LA IA DE GOOGLE PARA ESTO ,TE VA A INCENTIVAR A COMETER HERRORES ,VA A HACERTE BAJAR BINARIOS PARA OTRAS ARQUITECTURAS ,VA A METERTE HERRAMIENTAS QUE NO COMPILAN Y VA A HACER PARECER EL PROCESO UN INFIERNO 
+JAMÁS USES LA IA DE GOOGLE PARA ESTO ,TE VA A INCENTIVAR A COMETER ERRORES ,VA A HACERTE BAJAR BINARIOS PARA OTRAS ARQUITECTURAS ,VA A METERTE HERRAMIENTAS QUE NO COMPILAN Y VA A HACER PARECER EL PROCESO UN INFIERNO 
 
 paso a paso real para termux
 
-abres claude ,es el unico que vale la pena actualmente sin matarte con limites de uso (tambien sirve leo ,la ia de brave ,sorprendentemente funciona bien XD)
+abres claude ,es el único que vale la pena actualmente sin matarte con limites de uso (también sirve leo ,la ia de brave ,sorprendentemente funciona bien XD)
 
 le pides que te guie para instalar el android sdk y ndk ,estos existen compilados para termux
 yo uso los del repo termuxvoid ,tiene un script automatico para todo que te lo deja tan facil como
 
-pkg install androod-sdk android-ndk android-cmake
+pkg install android-sdk android-ndk android-cmake
 
 luego instalas java ,gradle y aapt2
 
 pkg install gradle openjdk-21 aapt2
 
 
-si no encuentra alguno ,actualuza con pkg update
+si no encuentra alguno ,actualiza con pkg update
 
 agp se autoinstala en el build
 
-si alguna herramienta falta ,instalala con pkg install nombre de la gerramienta ,si no sabes cual es ,pkg search *nombre*
+si alguna herramienta falta ,instalala con pkg install nombre de la herramienta ,si no sabes cual es ,pkg search *nombre*
