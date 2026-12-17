@@ -64,7 +64,7 @@ Al aportar: ૮₍ ˃ ⤙ ˂ ₎ა
 ## graddlew y warpers
 
 -- no hay ,ni va a haber
--- el programa usa gradle assembledebug puesto qie fue pensando para termux donde gradle se instala directamente en la terminal y gradlew baja aapt2 de x86
+-- el programa usa gradle assembledebug puesto que fue pensando para termux donde gradle se instala directamente en la terminal y gradlew baja aapt2 de x86
 
 ## java ,make ,cmake ,clang ,ninja
  
