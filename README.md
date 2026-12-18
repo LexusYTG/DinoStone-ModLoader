@@ -2,13 +2,13 @@
 
 ## Objetivo
 
-Que la comunidad de ARK: Survival Evolved en el celular pueda crear sus propios mods.
+Que la comunidad del juego en el celular pueda crear sus propios mods.
 
 La idea es que quien tenga algo en mente pueda concentrarse en eso, sin tener que resolver por su cuenta cómo meterlo en el juego.
 
 ## Motivación
 
-Cada jugador se imagina un ARK un poco distinto: con otras criaturas, otros objetos, otras reglas u otras comodidades. Ninguna versión del juego puede contentar a todos, pero una comunidad con herramientas puede armar lo que cada uno busca.
+Cada jugador se imagina un arca un poco distinto: con otras criaturas, otros objetos, otras reglas u otras comodidades. Ninguna versión del juego puede contentar a todos, pero una comunidad con herramientas puede armar lo que cada uno busca.
 
 DinoStone quiere ser ese punto de partida. Que una idea no muera porque para probarla había que saber demasiado, y que el trabajo que alguien ya resolvió no tenga que resolverlo de nuevo el siguiente.
 
@@ -108,3 +108,6 @@ si no encuentra alguno ,actualiza con pkg update
 agp se autoinstala en el build
 
 si alguna herramienta falta ,instalala con pkg install nombre de la herramienta ,si no sabes cuál es ,pkg search *nombre*
+
+
+ ## no o afiliado a Studio Wildcard, todo lo presente en este repositorio es código libre y o sin derechos de autor
