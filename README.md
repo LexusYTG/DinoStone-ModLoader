@@ -111,3 +111,5 @@ si alguna herramienta falta ,instalala con pkg install nombre de la herramienta 
 
 
  ## no o afiliado a Studio Wildcard, todo lo presente en este repositorio es código libre y o sin derechos de autor
+
+© LexusYTG 2026-2027
